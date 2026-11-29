@@ -26,7 +26,7 @@
 # PaymentMethod
 # MonthlyCharges
 # TotalCharges
-# Churn - Diabetic ( 1 or 0 )
+# Churn indicates whether a customer left the service.
 
 
 
@@ -35,6 +35,8 @@
 ########################################################################################
 
 # * 1.1.Importing necessary libraries*
+
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -57,7 +59,8 @@ pd.set_option('display.width', 500)
 ######################
 # * 1.2.Read the dataset*
 ######################
-df = pd.read_csv("datasets/Telco-Customer-Churn.csv")
+dataset_path = Path(__file__).resolve().parents[1] / "data" / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+df = pd.read_csv(dataset_path)
 
 # * Checking the data*
 def check_data(dataframe,head=5):
@@ -265,11 +268,6 @@ df.isnull().sum()
 ###############################################
 
 df.head()
-
-def cat_summary(dataframe,col_name):
-    print(pd.DataFrame({col_name: dataframe[col_name].value_counts(),
-                        "Ratio": 100 * dataframe[col_name].value_counts() / len(dataframe)}))
-    print("#########################################################################")
 
 for col in cat_cols:
     cat_summary(df,col)
