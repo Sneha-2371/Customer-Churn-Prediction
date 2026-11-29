@@ -39,6 +39,4 @@ In PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`.
 
 Open [Telco Customer Churn Prediction.ipynb](notebooks/Telco%20Customer%20Churn%20Prediction.ipynb) and run the cells in order. The notebook reads the bundled CSV from `data/`. The separate script in `src/` contains related feature-engineering experiments.
 
-## License
 
-The original notebook license is unconfirmed. Check the dataset terms on Kaggle and verify the notebook's original license before redistributing or relicensing its code.
