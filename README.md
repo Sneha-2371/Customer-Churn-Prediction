@@ -75,9 +75,4 @@ Open the notebook inside the `notebooks/` directory and execute the cells.
 - Streamlit Dashboard
 - MLflow Experiment Tracking
 
-## 📄 License
-Refer to the LICENSE file for licensing terms and original project attribution.
-
----
-
 ⭐ Explore the project and feel free to share your feedback.
