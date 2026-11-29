@@ -7,4 +7,5 @@ scikit-learn
 xgboost
 lightgbm
 catboost
-imblearn
+imbalanced-learn
+notebook
